@@ -225,6 +225,12 @@ export function LoungePage() {
         viewMode,
       },
     });
+
+    if (node.content.slug === 'santa') {
+     window.location.assign('/games/santa/');
+     return;
+   }
+
     navigate(node.content.eventConfig?.targetRoutePath ?? node.content.routePath);
   }
 
